@@ -1,4 +1,4 @@
-# Sistema de Gestión de Talleres Automotrices
+# Sistema de Gestión de Talleres Automotrices - kevin caballero
 
 Aplicación web interna de arquitectura cliente-servidor (MVC) para centralizar y controlar el ciclo de atención de vehículos en un taller automotriz, desde el ingreso del vehículo hasta el cierre y entrega al cliente.
 
