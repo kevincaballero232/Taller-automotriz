@@ -143,6 +143,8 @@ Taller-automotriz/
 ├── documentacion/
 │   ├── HISTORIAS_DE_USUARIO.md                       # Historias de usuario en Markdown (HU-01 a HU-38)
 │   ├── Historias_de_Usuario_Taller_Automotriz.docx   # Historias de usuario en Word (HU-01 a HU-38)
+│   ├── MER_Taller_Automotriz.drawio                  # Modelo Entidad-Relación editable (Draw.io)
+│   ├── MER_Taller_Automotriz.png                     # Modelo Entidad-Relación (imagen PNG)
 │   ├── PRODUCT_BACKLOG.md                            # Product Backlog en Markdown
 │   ├── Product_Backlog_Taller_Automotriz.xlsx        # Product Backlog priorizado en Excel
 │   └── SRS_Talleres_Automotrices_v1_2.docx           # Especificación de Requisitos de Software (v1.2)
@@ -154,6 +156,7 @@ Taller-automotriz/
 ## Documentación de referencia
 
 - **Especificación de Requisitos de Software (SRS v1.2):** [documentacion/SRS_Talleres_Automotrices_v1_2.docx](documentacion/SRS_Talleres_Automotrices_v1_2.docx)
+- **Modelo Entidad–Relación (MER):** [Imagen PNG](documentacion/MER_Taller_Automotriz.png) · [Archivo editable Draw.io](documentacion/MER_Taller_Automotriz.drawio)
 - **Historias de Usuario (Word):** [documentacion/Historias_de_Usuario_Taller_Automotriz.docx](documentacion/Historias_de_Usuario_Taller_Automotriz.docx) · ([versión Markdown](documentacion/HISTORIAS_DE_USUARIO.md))
 - **Product Backlog (Excel):** [documentacion/Product_Backlog_Taller_Automotriz.xlsx](documentacion/Product_Backlog_Taller_Automotriz.xlsx) · ([versión Markdown](documentacion/PRODUCT_BACKLOG.md))
 - **Estándares de referencia:** ISO/IEC/IEEE 29148 (ingeniería de requisitos) e ISO/IEC 25010 (calidad de software).
