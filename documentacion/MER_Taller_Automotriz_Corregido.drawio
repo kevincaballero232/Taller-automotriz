@@ -1,0 +1,1009 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="MER · Taller automotriz" id="mer">
+    <mxGraphModel pageWidth="2200" pageHeight="1510" page="1" background="#f5f7fa" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="edge2" edge="1" parent="1" source="CLIENTES" target="VEHICULOS" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.19927536231884058;entryX=0;entryY=0.23706896551724138;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="VEHICULOS" target="HISTORIAL_PROPIETARIOS" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.23706896551724138;entryX=0;entryY=0.2925531914893617;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="MECANICOS" target="USUARIOS" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.23706896551724138;entryX=0;entryY=0.2619047619047619;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="SERVICIOS" target="ORDEN_SERVICIO" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.2619047619047619;entryX=0;entryY=0.2619047619047619;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="ORDEN_SERVICIO" target="ORDENES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.2619047619047619;entryX=0;entryY=0.13480392156862744;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" source="ORDENES" target="AUTORIZACIONES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.13480392156862744;entryX=0;entryY=0.23706896551724138;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" source="REPUESTOS" target="REPARACIONES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.3819444444444444;entryX=0;entryY=0.21653543307086615;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" edge="1" parent="1" source="REPARACIONES" target="PENDIENTES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.21653543307086615;entryX=0;entryY=0.23706896551724138;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" edge="1" parent="1" source="CLIENTES" target="ORDENES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=0.4;exitY=1;entryX=0.12;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="189.20000000000002" y="461" />
+              <mxPoint x="947.76" y="461" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge11" edge="1" parent="1" source="VEHICULOS" target="ORDENES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=0.5;exitY=1;entryX=0.3;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="664.0" y="433" />
+              <mxPoint x="1019.4" y="433" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge12" edge="1" parent="1" source="MECANICOS" target="ORDENES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=0.35;exitY=1;entryX=0.8;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1474.3" y="448" />
+              <mxPoint x="1218.4" y="448" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge13" edge="1" parent="1" source="ORDENES" target="REPARACIONES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=0.25;exitY=1;entryX=0.45;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="999.5" y="1010" />
+              <mxPoint x="644.1" y="1010" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge14" edge="1" parent="1" source="ORDENES" target="PENDIENTES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=0.65;exitY=1;entryX=0.65;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1158.7" y="1025" />
+              <mxPoint x="1158.7" y="1025" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge15" edge="1" parent="1" source="ORDENES" target="BITACORA_ORDEN" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=1;exitY=0.78;entryX=0.6;entryY=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2008.8" y="838.24" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge16" edge="1" parent="1" source="MECANICOS" target="REPARACIONES" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=0.12;exitY=1;entryX=0.83;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1382.76" y="405" />
+              <mxPoint x="1318" y="405" />
+              <mxPoint x="1318" y="978" />
+              <mxPoint x="795.34" y="978" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge17" edge="1" parent="1" source="CLIENTES" target="HISTORIAL_PROPIETARIOS" style="edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=2;strokeColor=#677e91;exitX=0.68;exitY=0;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300.64" y="107" />
+              <mxPoint x="1099" y="107" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l18" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="422.0" y="158.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l19" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="437.0" y="177.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l20" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="857.0" y="158.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l21" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="872.0" y="177.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l22" parent="1" vertex="1" value="0..1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1727.0" y="158.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l23" parent="1" vertex="1" value="0..1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1742.0" y="177.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l24" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="422.0" y="558.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l25" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="437.0" y="577.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l26" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="857.0" y="558.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l27" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="872.0" y="577.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l28" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1292.0" y="558.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l29" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1307.0" y="577.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l30" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="422.0" y="1118.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l31" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="437.0" y="1137.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l32" parent="1" vertex="1" value="0..1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="857.0" y="1118.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l33" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="872.0" y="1137.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l34" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="183.20000000000002" y="398.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l35" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="941.76" y="505.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l36" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="658.0" y="354.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l37" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1013.4" y="505.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l38" parent="1" vertex="1" value="0..1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1468.3" y="354.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l39" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1212.4" y="505.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l40" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="993.5" y="930.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l41" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="638.1" y="1065.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l42" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1152.7" y="930.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l43" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1152.7" y="1065.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l44" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1292.0" y="821.24" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l45" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="2002.8" y="710.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l46" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1376.76" y="354.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l47" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="789.3399999999999" y="1065.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l48" parent="1" vertex="1" value="1" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="294.64000000000004" y="105.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l49" parent="1" vertex="1" value="N" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=10;fontStyle=1;fontColor=#344e62;">
+          <mxGeometry x="1093.0" y="105.0" width="42" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l50" parent="1" vertex="1" value="Modelo entidad–relación del taller automotriz" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=32;fontStyle=1;fontColor=#172e44;">
+          <mxGeometry x="30" y="18" width="2100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="l51" parent="1" vertex="1" value="Sistema de gestión de talleres automotrices   /   SRS v1.2   /   MySQL 8.4   /   13 entidades" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=none;fontFamily=DejaVu Sans;fontSize=17;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="30" y="68" width="2100" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="CLIENTES" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="30" y="120" width="398" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="l53" parent="CLIENTES" vertex="1" value="CLIENTES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#22577c;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l54" parent="CLIENTES" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l55" parent="CLIENTES" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l56" parent="CLIENTES" vertex="1" value="tipo_documento" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l57" parent="CLIENTES" vertex="1" value="ENUM CC/CE/NIT/PAS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l58" parent="CLIENTES" vertex="1" value="numero_documento" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l59" parent="CLIENTES" vertex="1" value="VARCHAR(30)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l60" parent="CLIENTES" vertex="1" value="nombres" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l61" parent="CLIENTES" vertex="1" value="VARCHAR(120)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l62" parent="CLIENTES" vertex="1" value="apellidos_razon_social" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l63" parent="CLIENTES" vertex="1" value="VARCHAR(150)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l64" parent="CLIENTES" vertex="1" value="telefono" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l65" parent="CLIENTES" vertex="1" value="VARCHAR(30)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l66" parent="CLIENTES" vertex="1" value="correo" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l67" parent="CLIENTES" vertex="1" value="VARCHAR(150) ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l68" parent="CLIENTES" vertex="1" value="direccion" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l69" parent="CLIENTES" vertex="1" value="VARCHAR(200) ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l70" parent="CLIENTES" vertex="1" value="activo" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="210" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l71" parent="CLIENTES" vertex="1" value="BOOLEAN" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="210" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l72" parent="CLIENTES" vertex="1" value="created_at, updated_at" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="232" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l73" parent="CLIENTES" vertex="1" value="TIMESTAMP" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="232" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l74" parent="CLIENTES" vertex="1" value="UQ (tipo_documento, numero_documento)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#e4ebef;fontFamily=DejaVu Sans;fontSize=12;fontStyle=1;fontColor=#22577c;">
+          <mxGeometry x="0" y="254" width="398" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="VEHICULOS" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="465" y="120" width="398" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="l76" parent="VEHICULOS" vertex="1" value="VEHICULOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#11776b;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l77" parent="VEHICULOS" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l78" parent="VEHICULOS" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l79" parent="VEHICULOS" vertex="1" value="cliente_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l80" parent="VEHICULOS" vertex="1" value="FK → CLIENTES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l81" parent="VEHICULOS" vertex="1" value="placa" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l82" parent="VEHICULOS" vertex="1" value="VARCHAR(7) · UQ" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l83" parent="VEHICULOS" vertex="1" value="tipo, marca, linea" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l84" parent="VEHICULOS" vertex="1" value="VARCHAR" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l85" parent="VEHICULOS" vertex="1" value="anio" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l86" parent="VEHICULOS" vertex="1" value="SMALLINT" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l87" parent="VEHICULOS" vertex="1" value="color" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l88" parent="VEHICULOS" vertex="1" value="VARCHAR(40)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l89" parent="VEHICULOS" vertex="1" value="vin" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l90" parent="VEHICULOS" vertex="1" value="VARCHAR(30) ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l91" parent="VEHICULOS" vertex="1" value="activo" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l92" parent="VEHICULOS" vertex="1" value="BOOLEAN" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l93" parent="VEHICULOS" vertex="1" value="created_at, updated_at" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="210" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l94" parent="VEHICULOS" vertex="1" value="TIMESTAMP" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="210" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="HISTORIAL_PROPIETARIOS" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="900" y="120" width="398" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="l96" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="HISTORIAL_PROPIETARIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#11776b;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l97" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l98" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l99" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="vehiculo_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l100" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="FK → VEHICULOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l101" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="propietario_anterior_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l102" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="FK → CLIENTES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l103" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="propietario_nuevo_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l104" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="FK → CLIENTES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l105" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="usuario_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l106" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="FK → USUARIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l107" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="fecha_hora" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l108" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="DATETIME" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l109" parent="HISTORIAL_PROPIETARIOS" vertex="1" value="Solo inserción" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#e4ebef;fontFamily=DejaVu Sans;fontSize=12;fontStyle=1;fontColor=#11776b;">
+          <mxGeometry x="0" y="166" width="398" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="MECANICOS" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="1335" y="120" width="398" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="l111" parent="MECANICOS" vertex="1" value="MECANICOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#664682;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l112" parent="MECANICOS" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l113" parent="MECANICOS" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l114" parent="MECANICOS" vertex="1" value="usuario_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l115" parent="MECANICOS" vertex="1" value="FK → USUARIOS · UQ ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l116" parent="MECANICOS" vertex="1" value="tipo_documento" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l117" parent="MECANICOS" vertex="1" value="VARCHAR(10)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l118" parent="MECANICOS" vertex="1" value="numero_documento" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l119" parent="MECANICOS" vertex="1" value="VARCHAR(30) · UQ" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l120" parent="MECANICOS" vertex="1" value="nombres, apellidos" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l121" parent="MECANICOS" vertex="1" value="VARCHAR(120)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l122" parent="MECANICOS" vertex="1" value="telefono" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l123" parent="MECANICOS" vertex="1" value="VARCHAR(30)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l124" parent="MECANICOS" vertex="1" value="especialidad" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l125" parent="MECANICOS" vertex="1" value="VARCHAR(100)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l126" parent="MECANICOS" vertex="1" value="fecha_ingreso" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l127" parent="MECANICOS" vertex="1" value="DATE" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l128" parent="MECANICOS" vertex="1" value="activo" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="210" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l129" parent="MECANICOS" vertex="1" value="BOOLEAN" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="210" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="USUARIOS" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="1770" y="120" width="398" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="l131" parent="USUARIOS" vertex="1" value="USUARIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#664682;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l132" parent="USUARIOS" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l133" parent="USUARIOS" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l134" parent="USUARIOS" vertex="1" value="nombre" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l135" parent="USUARIOS" vertex="1" value="VARCHAR(120)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l136" parent="USUARIOS" vertex="1" value="correo" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l137" parent="USUARIOS" vertex="1" value="VARCHAR(150) · UQ" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l138" parent="USUARIOS" vertex="1" value="password" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l139" parent="USUARIOS" vertex="1" value="VARCHAR(255) · hash" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l140" parent="USUARIOS" vertex="1" value="rol" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l141" parent="USUARIOS" vertex="1" value="ENUM admin/recep/mec" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l142" parent="USUARIOS" vertex="1" value="activo" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l143" parent="USUARIOS" vertex="1" value="BOOLEAN" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l144" parent="USUARIOS" vertex="1" value="debe_cambiar_password" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l145" parent="USUARIOS" vertex="1" value="BOOLEAN" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l146" parent="USUARIOS" vertex="1" value="created_at, updated_at" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l147" parent="USUARIOS" vertex="1" value="TIMESTAMP" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="SERVICIOS" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="30" y="520" width="398" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="l149" parent="SERVICIOS" vertex="1" value="SERVICIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#a25b17;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l150" parent="SERVICIOS" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l151" parent="SERVICIOS" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l152" parent="SERVICIOS" vertex="1" value="codigo" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l153" parent="SERVICIOS" vertex="1" value="VARCHAR(30) · UQ" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l154" parent="SERVICIOS" vertex="1" value="nombre" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l155" parent="SERVICIOS" vertex="1" value="VARCHAR(120)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l156" parent="SERVICIOS" vertex="1" value="descripcion" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l157" parent="SERVICIOS" vertex="1" value="TEXT ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l158" parent="SERVICIOS" vertex="1" value="categoria" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l159" parent="SERVICIOS" vertex="1" value="VARCHAR(80)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l160" parent="SERVICIOS" vertex="1" value="precio_base" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l161" parent="SERVICIOS" vertex="1" value="DECIMAL(12,2)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l162" parent="SERVICIOS" vertex="1" value="duracion_horas" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l163" parent="SERVICIOS" vertex="1" value="DECIMAL(5,2)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l164" parent="SERVICIOS" vertex="1" value="activo" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l165" parent="SERVICIOS" vertex="1" value="BOOLEAN" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ORDEN_SERVICIO" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="465" y="520" width="398" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="l167" parent="ORDEN_SERVICIO" vertex="1" value="ORDEN_SERVICIO" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#a25b17;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l168" parent="ORDEN_SERVICIO" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l169" parent="ORDEN_SERVICIO" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l170" parent="ORDEN_SERVICIO" vertex="1" value="orden_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l171" parent="ORDEN_SERVICIO" vertex="1" value="FK → ORDENES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l172" parent="ORDEN_SERVICIO" vertex="1" value="servicio_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l173" parent="ORDEN_SERVICIO" vertex="1" value="FK → SERVICIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l174" parent="ORDEN_SERVICIO" vertex="1" value="cantidad" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l175" parent="ORDEN_SERVICIO" vertex="1" value="INT &gt; 0" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l176" parent="ORDEN_SERVICIO" vertex="1" value="precio_aplicado" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l177" parent="ORDEN_SERVICIO" vertex="1" value="DECIMAL(12,2)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l178" parent="ORDEN_SERVICIO" vertex="1" value="observacion" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l179" parent="ORDEN_SERVICIO" vertex="1" value="VARCHAR(255) ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l180" parent="ORDEN_SERVICIO" vertex="1" value="UQ (orden_id, servicio_id)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#e4ebef;fontFamily=DejaVu Sans;fontSize=12;fontStyle=1;fontColor=#a25b17;">
+          <mxGeometry x="0" y="166" width="398" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l181" parent="ORDEN_SERVICIO" vertex="1" value="Precio aplicado inmutable" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#e4ebef;fontFamily=DejaVu Sans;fontSize=12;fontStyle=1;fontColor=#a25b17;">
+          <mxGeometry x="0" y="188" width="398" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ORDENES" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="900" y="520" width="398" height="408" as="geometry" />
+        </mxCell>
+        <mxCell id="l183" parent="ORDENES" vertex="1" value="ORDENES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#223e5d;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l184" parent="ORDENES" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l185" parent="ORDENES" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l186" parent="ORDENES" vertex="1" value="vehiculo_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l187" parent="ORDENES" vertex="1" value="FK → VEHICULOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l188" parent="ORDENES" vertex="1" value="propietario_al_ingreso_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l189" parent="ORDENES" vertex="1" value="FK → CLIENTES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l190" parent="ORDENES" vertex="1" value="solicitante_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l191" parent="ORDENES" vertex="1" value="FK → CLIENTES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l192" parent="ORDENES" vertex="1" value="mecanico_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l193" parent="ORDENES" vertex="1" value="FK → MECANICOS ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l194" parent="ORDENES" vertex="1" value="creada_por" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l195" parent="ORDENES" vertex="1" value="FK → USUARIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l196" parent="ORDENES" vertex="1" value="numero" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l197" parent="ORDENES" vertex="1" value="VARCHAR(20) · UQ" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l198" parent="ORDENES" vertex="1" value="fecha_ingreso" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l199" parent="ORDENES" vertex="1" value="DATETIME" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l200" parent="ORDENES" vertex="1" value="motivo_ingreso" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="210" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l201" parent="ORDENES" vertex="1" value="TEXT" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="210" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l202" parent="ORDENES" vertex="1" value="kilometraje" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="232" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l203" parent="ORDENES" vertex="1" value="INT" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="232" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l204" parent="ORDENES" vertex="1" value="observaciones_ingreso" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="254" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l205" parent="ORDENES" vertex="1" value="TEXT ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="254" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l206" parent="ORDENES" vertex="1" value="fecha_estimada_entrega" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="276" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l207" parent="ORDENES" vertex="1" value="DATE ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="276" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l208" parent="ORDENES" vertex="1" value="estado" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="298" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l209" parent="ORDENES" vertex="1" value="ENUM · 7 estados" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="298" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l210" parent="ORDENES" vertex="1" value="total" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="320" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l211" parent="ORDENES" vertex="1" value="DECIMAL(12,2)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="320" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l212" parent="ORDENES" vertex="1" value="fecha_cierre" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="342" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l213" parent="ORDENES" vertex="1" value="DATETIME ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="342" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l214" parent="ORDENES" vertex="1" value="entregada_en" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="364" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l215" parent="ORDENES" vertex="1" value="DATETIME ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="364" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l216" parent="ORDENES" vertex="1" value="motivo_cancelacion" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="386" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l217" parent="ORDENES" vertex="1" value="TEXT ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="386" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="AUTORIZACIONES" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="1335" y="520" width="398" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="l219" parent="AUTORIZACIONES" vertex="1" value="AUTORIZACIONES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#223e5d;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l220" parent="AUTORIZACIONES" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l221" parent="AUTORIZACIONES" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l222" parent="AUTORIZACIONES" vertex="1" value="orden_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l223" parent="AUTORIZACIONES" vertex="1" value="FK → ORDENES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l224" parent="AUTORIZACIONES" vertex="1" value="cliente_autorizante_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l225" parent="AUTORIZACIONES" vertex="1" value="FK → CLIENTES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l226" parent="AUTORIZACIONES" vertex="1" value="registrada_por" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l227" parent="AUTORIZACIONES" vertex="1" value="FK → USUARIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l228" parent="AUTORIZACIONES" vertex="1" value="monto_autorizado" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l229" parent="AUTORIZACIONES" vertex="1" value="DECIMAL(12,2)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l230" parent="AUTORIZACIONES" vertex="1" value="decision" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l231" parent="AUTORIZACIONES" vertex="1" value="aprobada / rechazada" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l232" parent="AUTORIZACIONES" vertex="1" value="medio" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l233" parent="AUTORIZACIONES" vertex="1" value="VARCHAR(50)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l234" parent="AUTORIZACIONES" vertex="1" value="observacion" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l235" parent="AUTORIZACIONES" vertex="1" value="TEXT ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l236" parent="AUTORIZACIONES" vertex="1" value="fecha" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="210" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l237" parent="AUTORIZACIONES" vertex="1" value="DATETIME" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="210" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="BITACORA_ORDEN" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="1770" y="520" width="398" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="l239" parent="BITACORA_ORDEN" vertex="1" value="BITACORA_ORDEN" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#223e5d;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l240" parent="BITACORA_ORDEN" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l241" parent="BITACORA_ORDEN" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l242" parent="BITACORA_ORDEN" vertex="1" value="orden_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l243" parent="BITACORA_ORDEN" vertex="1" value="FK → ORDENES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l244" parent="BITACORA_ORDEN" vertex="1" value="usuario_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l245" parent="BITACORA_ORDEN" vertex="1" value="FK → USUARIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l246" parent="BITACORA_ORDEN" vertex="1" value="evento" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l247" parent="BITACORA_ORDEN" vertex="1" value="VARCHAR(80)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l248" parent="BITACORA_ORDEN" vertex="1" value="detalle" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l249" parent="BITACORA_ORDEN" vertex="1" value="TEXT" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l250" parent="BITACORA_ORDEN" vertex="1" value="fecha_hora" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l251" parent="BITACORA_ORDEN" vertex="1" value="DATETIME" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l252" parent="BITACORA_ORDEN" vertex="1" value="Solo inserción" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#e4ebef;fontFamily=DejaVu Sans;fontSize=12;fontStyle=1;fontColor=#223e5d;">
+          <mxGeometry x="0" y="166" width="398" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="REPUESTOS" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="30" y="1080" width="398" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="l254" parent="REPUESTOS" vertex="1" value="REPUESTOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#994338;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l255" parent="REPUESTOS" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l256" parent="REPUESTOS" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l257" parent="REPUESTOS" vertex="1" value="reparacion_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l258" parent="REPUESTOS" vertex="1" value="FK → REPARACIONES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l259" parent="REPUESTOS" vertex="1" value="descripcion" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l260" parent="REPUESTOS" vertex="1" value="VARCHAR(200)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l261" parent="REPUESTOS" vertex="1" value="cantidad" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l262" parent="REPUESTOS" vertex="1" value="DECIMAL(10,2) &gt; 0" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l263" parent="REPUESTOS" vertex="1" value="valor_unitario" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l264" parent="REPUESTOS" vertex="1" value="DECIMAL(12,2) ≥ 0" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="REPARACIONES" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="465" y="1080" width="398" height="254" as="geometry" />
+        </mxCell>
+        <mxCell id="l266" parent="REPARACIONES" vertex="1" value="REPARACIONES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#994338;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l267" parent="REPARACIONES" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l268" parent="REPARACIONES" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l269" parent="REPARACIONES" vertex="1" value="orden_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l270" parent="REPARACIONES" vertex="1" value="FK → ORDENES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l271" parent="REPARACIONES" vertex="1" value="ejecutor_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l272" parent="REPARACIONES" vertex="1" value="FK → MECANICOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l273" parent="REPARACIONES" vertex="1" value="registrada_por" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l274" parent="REPARACIONES" vertex="1" value="FK → USUARIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l275" parent="REPARACIONES" vertex="1" value="fecha_hora" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l276" parent="REPARACIONES" vertex="1" value="DATETIME" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l277" parent="REPARACIONES" vertex="1" value="actividad" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l278" parent="REPARACIONES" vertex="1" value="TEXT" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l279" parent="REPARACIONES" vertex="1" value="resultado" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l280" parent="REPARACIONES" vertex="1" value="ENUM · 3 resultados" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l281" parent="REPARACIONES" vertex="1" value="horas" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l282" parent="REPARACIONES" vertex="1" value="DECIMAL(5,2)" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l283" parent="REPARACIONES" vertex="1" value="anulada" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="210" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l284" parent="REPARACIONES" vertex="1" value="BOOLEAN" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="210" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l285" parent="REPARACIONES" vertex="1" value="motivo_anulacion" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="232" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l286" parent="REPARACIONES" vertex="1" value="TEXT ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="232" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="PENDIENTES" parent="1" vertex="1" value="" style="rounded=0;fillColor=#ffffff;strokeColor=#a9b6c0;container=1;collapsible=0;">
+          <mxGeometry x="900" y="1080" width="398" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="l288" parent="PENDIENTES" vertex="1" value="PENDIENTES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#994338;fontFamily=DejaVu Sans;fontSize=17;fontStyle=1;fontColor=white;">
+          <mxGeometry x="0" y="0" width="398" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="l289" parent="PENDIENTES" vertex="1" value="id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="34" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l290" parent="PENDIENTES" vertex="1" value="PK · BIGINT AI" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="34" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l291" parent="PENDIENTES" vertex="1" value="orden_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="56" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l292" parent="PENDIENTES" vertex="1" value="FK → ORDENES" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="56" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l293" parent="PENDIENTES" vertex="1" value="reparacion_id" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="78" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l294" parent="PENDIENTES" vertex="1" value="FK → REPARACIONES ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="78" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l295" parent="PENDIENTES" vertex="1" value="registrado_por" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="100" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l296" parent="PENDIENTES" vertex="1" value="FK → USUARIOS" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="100" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l297" parent="PENDIENTES" vertex="1" value="actualizado_por" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="122" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l298" parent="PENDIENTES" vertex="1" value="FK → USUARIOS ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="122" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l299" parent="PENDIENTES" vertex="1" value="descripcion" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="144" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l300" parent="PENDIENTES" vertex="1" value="TEXT" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="144" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l301" parent="PENDIENTES" vertex="1" value="estado" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="166" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l302" parent="PENDIENTES" vertex="1" value="abierto / resuelto / descartado" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="166" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l303" parent="PENDIENTES" vertex="1" value="motivo_descarte" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="188" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l304" parent="PENDIENTES" vertex="1" value="TEXT ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#eaf0f5;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="188" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l305" parent="PENDIENTES" vertex="1" value="fecha_decision" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="0" y="210" width="200" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l306" parent="PENDIENTES" vertex="1" value="DATETIME ?" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=12;fontStyle=0;fontColor=#334e62;">
+          <mxGeometry x="200" y="210" width="198" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="l307" parent="1" vertex="1" value="Lectura del modelo y reglas de integridad" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#223e5d;fontFamily=DejaVu Sans;fontSize=19;fontStyle=1;fontColor=white;">
+          <mxGeometry x="1335" y="993" width="831" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="l308" parent="1" vertex="1" value="PK = clave primaria · FK = clave foránea · UQ = valor único · AI = autoincremental." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1029" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l309" parent="1" vertex="1" value="? = campo opcional. Las FK son BIGINT y apuntan al id de la tabla indicada." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1054" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l310" parent="1" vertex="1" value="Cada FK vincula una fila con un registro de destino. Varias filas pueden compartirlo," style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1079" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l311" parent="1" vertex="1" value="salvo cuando la FK es única. Las referencias de auditoría se indican en cada tabla." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1104" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l312" parent="1" vertex="1" value="Mecánico ↔ usuario: 0..1 en ambos extremos. El vínculo es opcional y exclusivo." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1129" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l313" parent="1" vertex="1" value="Un vehículo puede tener muchas órdenes históricas y hasta una abierta (RN-004)." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1154" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l314" parent="1" vertex="1" value="El mecánico responsable es opcional al recibir y obligatorio desde diagnóstico (RN-006)." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1179" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l315" parent="1" vertex="1" value="Autoriza el propietario al ingreso. Rige la última decisión registrada (RN-015)." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1204" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l316" parent="1" vertex="1" value="En reparación, un total superior al 110 % aprobado exige nueva autorización." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1229" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l317" parent="1" vertex="1" value="Un pendiente abierto impide finalizar y cerrar (RN-010). Si se vincula con una" style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1254" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l318" parent="1" vertex="1" value="reparación, ambos registros deben pertenecer a la misma orden." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1279" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l319" parent="1" vertex="1" value="El total en COP suma servicios y repuestos de actividades vigentes (RN-014)." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1304" width="831" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l320" parent="1" vertex="1" value="Bajas lógicas · FK con ON DELETE RESTRICT · Zona horaria America/Bogota." style="text;html=0;align=left;verticalAlign=middle;spacingLeft=7;strokeColor=none;fillColor=#ffffff;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#172e44;">
+          <mxGeometry x="1335" y="1329" width="831" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
