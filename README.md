@@ -1,4 +1,4 @@
-# Sistema de Gestión de Talleres Automotrices
+# Sistema de Gestión de Talleres Automotrices - kevin caballero
 
 Aplicación web interna de arquitectura cliente-servidor (MVC) para centralizar y controlar el ciclo de atención de vehículos en un taller automotriz, desde el ingreso del vehículo hasta el cierre y entrega al cliente.
 
@@ -141,8 +141,12 @@ El proyecto sigue **Scrum simplificado** con una duración total de **4 semanas*
 ```text
 Taller-automotriz/
 ├── documentacion/
-│   └── SRS_Talleres_Automotrices_v1_2.docx   # Especificación de Requisitos de Software (v1.2)
-└── README.md                                 # Documentación principal del proyecto
+│   ├── HISTORIAS_DE_USUARIO.md                       # Historias de usuario en Markdown (HU-01 a HU-38)
+│   ├── Historias_de_Usuario_Taller_Automotriz.docx   # Historias de usuario en Word (HU-01 a HU-38)
+│   ├── PRODUCT_BACKLOG.md                            # Product Backlog en Markdown
+│   ├── Product_Backlog_Taller_Automotriz.xlsx        # Product Backlog priorizado en Excel
+│   └── SRS_Talleres_Automotrices_v1_2.docx           # Especificación de Requisitos de Software (v1.2)
+└── README.md                                         # Documentación principal del proyecto
 ```
 
 ---
@@ -150,4 +154,6 @@ Taller-automotriz/
 ## Documentación de referencia
 
 - **Especificación de Requisitos de Software (SRS v1.2):** [documentacion/SRS_Talleres_Automotrices_v1_2.docx](documentacion/SRS_Talleres_Automotrices_v1_2.docx)
+- **Historias de Usuario (Word):** [documentacion/Historias_de_Usuario_Taller_Automotriz.docx](documentacion/Historias_de_Usuario_Taller_Automotriz.docx) · ([versión Markdown](documentacion/HISTORIAS_DE_USUARIO.md))
+- **Product Backlog (Excel):** [documentacion/Product_Backlog_Taller_Automotriz.xlsx](documentacion/Product_Backlog_Taller_Automotriz.xlsx) · ([versión Markdown](documentacion/PRODUCT_BACKLOG.md))
 - **Estándares de referencia:** ISO/IEC/IEEE 29148 (ingeniería de requisitos) e ISO/IEC 25010 (calidad de software).
